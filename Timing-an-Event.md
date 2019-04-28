@@ -48,3 +48,6 @@ Note that you need Internet connectivity to upload the results.
 * When uploading succeeds or fails, a message will pop up informing you what happened.
 
 <img src="https://github.com/xc-racer99/NFCTiming/raw/wiki/Screenshot_2019-04-13-11-54-46.png" height="480px">
+
+## Exporting results
+Since v1.1.103, there is an IOF xml (version 3.0) export method.  This is available from the menu (often the three little dots in the top-right of the screen, but it may be available via the menu button if your device has one).  It opens the Android "Share" menu which allows you to send the file via Bluetooth, open it with your email program as an attachment, etc.  The list of applications here will depend on what you have installed.
