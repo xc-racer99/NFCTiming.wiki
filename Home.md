@@ -5,3 +5,4 @@ This Android application is for basic timing of [orienteering](https://orienteer
 ### Topics
 * [Installation](https://github.com/xc-racer99/NFCTiming/wiki/Installation)
 * [Timing an event](https://github.com/xc-racer99/NFCTiming/wiki/Timing-an-Event)
+* [Local mode](https://github.com/xc-racer99/NFCTiming/wiki/Local-Mode)
